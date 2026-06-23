@@ -1,0 +1,77 @@
+{
+  "repositorios": {
+    "matera-spi/spi-main": {
+      "nome_display": "SPI Main",
+      "contratos": {
+        "api_contracts": {
+          "descricao": "Contrato de API",
+          "caminhos": [
+            "spi-main-contracts/src/main/resources/apis/swagger.yaml"
+          ]
+        },
+        "api_ui": {
+          "descricao": "Contrato de API - UI",
+          "caminhos": [
+            "spi-main-front-ui/src/main/resources/apis/swagger.yaml"
+          ]
+        },
+        "topicos_eventos": {
+          "descricao": "Contratos de Eventos/Tópicos",
+          "caminhos": [
+            "spi-main-contracts/src/main/resources/schemas/credit-topic-contract.json",
+            "spi-main-contracts/src/main/resources/schemas/debit-topic-contract.json",
+            "spi-main-contracts/src/main/resources/schemas/ip-account-events-contract.json",
+            "spi-main-contracts/src/main/resources/schemas/status/transition/status-transition-topic-contract.json"
+          ]
+        }
+      }
+    },
+    "matera-spi/spi-dispute": {
+      "nome_display": "SPI Dispute",
+      "contratos": {
+        "api_contracts": {
+          "descricao": "Contrato de API",
+          "caminhos": [
+            "dispute-contracts/src/main/resources/apis/swagger.yaml"
+          ]
+        },
+        "api_ui": {
+          "descricao": "Contrato de API - UI",
+          "caminhos": [
+            "dispute-ui/src/main/resources/apis/swagger.yaml"
+          ]
+        },
+        "topicos_eventos": {
+          "descricao": "Contratos de Eventos/Tópicos",
+          "caminhos": []
+        }
+      }
+    },
+    "matera-spi/spi-messaging": {
+      "nome_display": "SPI Messaging",
+      "contratos": {
+        "api_contracts": {
+          "descricao": "Contrato de API",
+          "caminhos": [
+            "messaging/src/main/resources/apis/swagger.yaml"
+          ]
+        },
+        "api_ui": {
+          "descricao": "Contrato de API - UI",
+          "caminhos": [
+            "messaging-front-ui/src/main/resources/apis/swagger.yaml"
+        ]
+        },
+        "topicos_eventos": {
+          "descricao": "Contratos de Eventos/Tópicos",
+          "caminhos": []
+        }
+      }
+    }
+  },
+  "notas": {
+    "estrutura": "Para cada repositório, mapeie os caminhos de cada tipo de contrato",
+    "adicionar_novo_contrato": "Adicione uma entrada em 'contratos' com chave única e lista de caminhos",
+    "atualizacao": "Atualize este arquivo conforme novos contratos forem adicionados aos repos"
+  }
+}
